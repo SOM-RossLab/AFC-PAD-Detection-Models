@@ -48,7 +48,7 @@ The notebook generates a representative synthetic dataset and runs the model end
 
 ## Data Availability
 
-The training and validation datasets contain protected health information (PHI) and cannot be shared publicly. For more details about the American Family Cohort database, see Balraj et al. (2023) and Nriagu et al. (2025) below. Researchers interested in the UCSD validation cohort should contact [corresponding author email].
+The training and validation datasets contain protected health information (PHI) and cannot be shared publicly. For more details about the American Family Cohort database, see Balraj et al. (2023) and Nriagu et al. (2025) below. Researchers interested in the UCSD validation cohort should contact e5ross@health.ucsd.edu.
 
 ---
 
