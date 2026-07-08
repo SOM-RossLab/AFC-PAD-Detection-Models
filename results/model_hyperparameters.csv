@@ -1,0 +1,21 @@
+Parameter,Search space,Optimized value
+max_depth,"int, 2 – 5",5
+max_leaves,"int, 4 – 20",19
+max_bin,"int, 64 – 256",209
+learning_rate,"float, 0.03 – 0.1 (log scale)",0.0854
+subsample,"float, 0.5 – 0.7",0.5989
+colsample_bytree,"float, 0.5 – 0.8",0.7695
+gamma,"float, 4 – 5 (log scale)",4.1689
+min_child_weight,"int, 10 – 30",14
+reg_alpha,"float, 3 – 10 (log scale)",4.6189
+reg_lambda,"float, 5 – 15",10.8378
+max_delta_step,"float, 3 – 5",4.3775
+n_estimators,"int, 50 – 400 (+ early stopping, 50 rounds)",391
+,,
+— Fixed (not searched) —,,
+tree_method,fixed,hist
+objective,fixed,binary:logistic
+eval_metric,fixed,logloss
+scale_pos_weight,fixed,1.0 (fixed — training cohort already 1:1 matched)
+random_state,fixed,11
+Optuna trials,—,100
